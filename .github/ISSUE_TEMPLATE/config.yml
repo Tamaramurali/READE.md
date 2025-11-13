@@ -1,0 +1,12 @@
+blank_issues_enabled: false
+
+contact_links:
+  - name: Security
+    url: /security
+    about: Report a security vulnerability
+
+issue_template:
+  - filename: bug_report.md
+  - filename: feature_request.md
+  - filename: bug_report.es.md
+  - filename: feature_request.es.md
