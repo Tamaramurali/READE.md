@@ -1,0 +1,21 @@
+# Node
+node_modules/
+
+# Android
+*.keystore
+/android/app/build/
+/android/.gradle/
+/android/app/src/debug/
+/android/app/src/main/assets/index.android.bundle
+/android/app/src/main/res/drawable-hdpi/
+/android/app/src/main/res/drawable-mdpi/
+/android/app/src/main/res/drawable-xhdpi/
+/android/app/src/main/res/drawable-xxhdpi/
+/android/app/src/main/res/drawable-xxxhdpi/
+/android/app/src/main/res/raw/
+
+# iOS
+/ios/build/
+/ios/Pods/
+*.xcworkspace
+*.xcuserdatad
